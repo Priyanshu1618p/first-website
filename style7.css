@@ -1,0 +1,97 @@
+*{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+}
+
+#top1{ display: flex; 
+       justify-content: center; 
+       gap: 270px; 
+       background-color: coral; 
+       height: 150px;
+       color: aliceblue; 
+       align-items: center;
+       text-shadow: 10px 15px 10px 10px rgb(180, 13, 13);}
+       /* border: 10px solid coral; } */
+
+#menu1{ display: flex; 
+        justify-content: center;
+        align-items: center;
+        width: 100%; 
+        height: 100px; 
+        background-color: coral; 
+        color: aliceblue; 
+        /* border: 5px solid coral; */
+        gap: 40px;}
+
+#menu1 h4:hover{
+          transform: scale(1.5);}
+
+/* #menu2{ display: flex; 
+       justify-content: baseline;} */
+
+.heading{ width: 100%; 
+             height: 150px;
+             display: flex; 
+             justify-content: center; 
+             align-items: center;
+             background-color: antiquewhite;
+             border: 5px solid antiquewhite;}
+
+.heading1{ color: brown; 
+                font-size: 50px; }
+
+
+.back{width: 100%;
+      height: 150vh;
+      display: flex; 
+      background-color: antiquewhite;
+      justify-content: center;}
+
+.about{ width: 80%;
+         height: 133vh; 
+         border-radius: 10px; 
+         background-color: #FED16A;
+         /* background-image: url(./sunset12.jpg);
+         background-size: cover;
+         background-position: center; */
+         font-size: 25px;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         flex-direction: column;
+         gap: 4vh;} 
+
+#Audio{width: 90%;
+       height: 20vh;
+       background-color: honeydew;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       flex-direction: column;
+       border-radius: 10px;} 
+#audio1{width: 90%;
+        height: 50%;} 
+#singer{color: coral;}                      
+                      
+
+
+    
+
+
+.foot1{ height: 30vh;
+          width: 100%;
+          background-color: coral;
+          color: aliceblue;}
+
+.foot2{height: 90px; 
+         padding-top: 45px;
+         padding-left: 150px;} 
+         
+         
+.foot3{ padding-left: 150px;}
+
+.foot4{ width: 100%;
+          display: flex;
+          justify-content: center;
+          padding-top: 40px;}

@@ -1,0 +1,162 @@
+*{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+}
+
+#top1{ display: flex; 
+       justify-content: center; 
+       gap: 270px; 
+       background-color: coral; 
+       height: 150px;
+       color: aliceblue; 
+       align-items: center;
+       text-shadow: 10px 15px 10px 10px rgb(180, 13, 13);}
+       /* border: 10px solid coral; } */
+
+#menu1{ display: flex; 
+        justify-content: center;
+        align-items: center;
+        width: 100%; 
+        height: 100px; 
+        background-color: coral; 
+        color: aliceblue; 
+        /* border: 5px solid coral; */
+        gap: 40px;}
+
+#menu1 h4:hover{
+          transform: scale(1.5);
+        }
+
+/* #menu2{ display: flex; 
+       justify-content: baseline;} */
+
+.heading{ width: 100%; 
+             height: 150px;
+             display: flex; 
+             justify-content: center; 
+             align-items: center;
+             background-color: antiquewhite;
+             border: 5px solid antiquewhite;}
+
+.heading1{ color: brown; 
+                font-size: 50px; }
+
+.back{width: 100%;
+      height: 82vh;
+      align-items: center; 
+      /* background-image: url(chalisa.jpg);
+      background-size: cover;
+      background-position: center; */
+      gap: 100px;
+      /* padding-top: 120px; */
+      padding-bottom: 120px;
+      padding-left: 100px;
+      padding-right: 100px;
+      display: grid;
+      background-color: antiquewhite;
+      grid-template-columns: repeat(3,80vh);
+      overflow-x: scroll;
+      scrollbar-width: none;}
+
+
+#story1{width: 100%;
+        height: 66vh;
+        /* border: solid black 5px; */
+        background-color: #FED16A;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 2vh;
+        border-radius: 10px;
+        padding-top: 2vh;
+        padding-bottom: 2vh;}
+
+#photo{width: 80%;
+        height: 20vh;
+        background-color: blueviolet;
+        border-radius: 5px;} 
+#image{width: 100%;
+       height: 20vh;
+       border-radius: 5px;}        
+
+#info{width: 95%;
+      height: 40vh;
+      background-color: rgb(225, 225, 243);
+      border-radius: 5px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding-right: 5%;
+      padding-left: 5%;}
+#info2{width: 95%;
+      height: 40vh;
+      background-color: rgb(225, 225, 243);
+      border-radius: 5px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding-right: 5%;
+      padding-left: 5%;
+      padding-bottom: 8%;} 
+#info3{width: 95%;
+      height: 40vh;
+      background-color: rgb(225, 225, 243);
+      border-radius: 5px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding-right: 5%;
+      padding-left: 5%;
+        padding-bottom: 12%;}           
+       
+#storyname{display: flex;
+           justify-content: center;
+           color: coral;}
+#storyname2{display: flex;
+           justify-content: center;
+           color: coral;}            
+
+
+/* #story2{width: 100%;
+        height: 80vh;
+        border: solid black 5px;
+        background-color: antiquewhite;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 12px;}  */
+
+/* #story3{width: 100%;
+        height: 80vh;
+        border: solid black 5px;
+        background-color: antiquewhite;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 12px;}  */
+
+
+
+.foot1{ height: 30vh;
+          width: 100%;
+          background-color: coral;
+          color: aliceblue;}
+
+.foot2{height: 90px; 
+         padding-top: 45px;
+         padding-left: 150px;} 
+         
+         
+.foot3{ padding-left: 150px;}
+
+.foot4{ width: 100%;
+          display: flex;
+          justify-content: center;
+          padding-top: 40px;}        

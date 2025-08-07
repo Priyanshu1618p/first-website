@@ -1,0 +1,178 @@
+*{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+}
+
+#top1{ display: flex; 
+       justify-content: center; 
+       gap: 270px; 
+       background-color: coral; 
+       height: 150px;
+       color: aliceblue; 
+       align-items: center;
+       text-shadow: 10px 15px 10px 10px rgb(180, 13, 13);}
+       /* border: 10px solid coral; } */
+
+#menu1{ display: flex; 
+        justify-content: center;
+        align-items: center;
+        width: 100%; 
+        height: 100px; 
+        background-color: coral; 
+        color: aliceblue; 
+        /* border: 5px solid coral; */
+        gap: 40px;}
+
+#menu1 h4:hover{
+          transform: scale(1.5);
+        }
+
+/* #menu2{ display: flex; 
+       justify-content: baseline;} */
+
+.heading{ width: 100%; 
+             height: 150px;
+             display: flex; 
+             justify-content: center; 
+             align-items: center;
+             background-color: antiquewhite;
+             border: 5px solid antiquewhite;}
+
+.heading1{ color: brown; 
+                font-size: 50px; }
+
+
+.back{width: 100%;
+      height: 82vh;
+      /* display: flex;  */
+      /* flex-direction: column; */
+      /* justify-content: center; */
+      /* background-image: url(chalisa.jpg);
+      background-size: cover;
+      background-position: center; */
+      /* padding-top: 120px; */
+      background-color: antiquewhite;
+      align-items: center; 
+      gap: 120px;
+      padding-bottom: 120px;
+      padding-left: 55px;
+      padding-right: 100px;
+      display: grid;
+      grid-template-columns: repeat(3,50vh);
+      overflow-x: scroll;
+      scrollbar-width: none;}
+
+
+/* .back div:hover{
+    background-color: blue;
+    transform: scale(1.1) rotate(0deg) translate(5px,5px) ;}       */
+      
+#temple1{height: 50vh;
+         width: 115%;
+         background-color: black;
+         border: solid 5px black;
+         border-radius: 5px;
+         box-shadow: 5px 20px 15px 0px rgb(195, 73, 12);}
+
+#hanumangarhi{width: 100%;
+              height: 18vh;}
+
+#info1{width: 100%;
+       height: 30vh;
+       background-color: rgb(225, 225, 243);
+}        
+        
+        
+
+#temple2{width: 115%;
+      height: 50vh;
+      background-color: black;
+      border-radius: 5px;
+      border: solid black 5px; box-shadow: 5px 20px 15px 0px rgb(195, 73, 12); }  
+      
+#BadeHanumanJi{width: 100%;
+        height: 18vh;}
+
+#info1{width: 100%;
+       height: 30vh;
+      background-color: rgb(225, 225, 243);}
+              
+
+#temple3{width: 115%;
+      height: 50vh; 
+      border-radius: 5px;      
+      background-color: black;
+      border: solid black 5px; box-shadow: 5px 20px 15px 0px rgb(195, 73, 12);}   
+      
+#MehandipurBalaji{width: 100%;
+        height: 18vh;}
+
+#info1{width: 100%;
+       height: 30vh;
+      background-color: rgb(225, 225, 243);}
+              
+
+#temple4{width: 115%;
+      height: 50vh;
+      border-radius: 5px;
+      background-color: black;
+      border: solid black 5px; box-shadow: 5px 20px 15px 0px rgb(195, 73, 12);}
+
+#PanchmukhiHanuman{width: 100%;
+        height: 18vh;}
+
+#info1{width: 100%;
+       height: 30vh;
+      background-color: rgb(225, 225, 243);}
+              
+
+#temple5{width: 115%;
+      height: 50vh;
+      border-radius: 5px;
+      background-color: black;
+      border: solid black 5px; box-shadow: 5px 20px 15px 0px rgb(195, 73, 12);}
+      
+#SalasarBalaji{width: 100%;
+        height: 18vh;}
+
+#info1{width: 100%;
+       height: 30vh;
+      background-color: rgb(225, 225, 243);}
+              
+
+#temple6{width: 115%;
+      height: 50vh;
+      border-radius: 5px;
+      background-color: black;
+      border: solid black 5px; box-shadow: 5px 20px 15px 0px rgb(195, 73, 12); }
+      
+#SankatMochanHanuman{width: 100%;
+        height: 18vh;}
+
+#info1{width: 100%;
+       height: 30vh;
+      background-color: rgb(225, 225, 243);}
+              
+
+
+      
+      
+      
+
+.foot1{ height: 30vh;
+          width: 100%;
+          background-color: coral;
+          color: aliceblue;}
+
+.foot2{height: 90px; 
+         padding-top: 45px;
+         padding-left: 150px;} 
+         
+         
+.foot3{ padding-left: 150px;}
+
+.foot4{ width: 100%;
+          display: flex;
+          justify-content: center;
+          padding-top: 40px;}      
